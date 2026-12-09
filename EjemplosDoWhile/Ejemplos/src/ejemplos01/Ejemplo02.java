@@ -28,9 +28,9 @@ public class Ejemplo02 {
             entrada.nextLine(); // limpieza de buffer
 
             System.out.println("Ingrese (s) si desea salir del ciclo ");
-            salida = entrada.nextLine(); // si
+            salida = entrada.nextLine(); // s
             //   si == s == >
-            if (salida.equals("s")) { // f
+            if (salida.equals("s")) { // v
                 bandera = false;
             }
             
