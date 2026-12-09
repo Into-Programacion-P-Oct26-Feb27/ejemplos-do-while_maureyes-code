@@ -33,3 +33,7 @@ public class Ejemplo05 {
         System.out.printf("%d\n", resultado);
     }
 }
+/*
+calcula 4 elevado a la 3  multiplicando 4 por sí mismo tres veces dentro
+de un bucle do-while y muestra 64 en pantalla.
+*/
