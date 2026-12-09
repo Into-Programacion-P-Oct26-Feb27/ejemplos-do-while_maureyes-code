@@ -26,11 +26,21 @@ public class Ejemplo01 {
     public static void main(String[] args) {
         int contador = 1;
         int suma = 0;
+        String informe= "";
         do {
-        
+           //informe=String.format("%s%d\n", informe,contador );
+           //informe=String.format("%d\n",contador);
+           suma= suma+contador;
             contador = contador + 1;
         } while (contador <= 10); 
-        System.out.printf("%d\n", suma);
+        informe=String.format("%sLa suma es: %d\n",informe ,suma);
+        System.out.printf("%s\n", informe);
     }
 
 }
+/*
+1)En la linea 31, se guarda los datos, por la variable informe q almacena, por eso
+en la salida sale la cadena de los valores q fue tomando el contador.
+2)Enla linea 32, se va sobre escribiendo, en la salida sel 10 porque solo se 
+remplazo el numero del contador y no se guardo.
+*/
