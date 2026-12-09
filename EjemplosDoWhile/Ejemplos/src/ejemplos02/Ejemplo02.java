@@ -37,6 +37,10 @@ public class Ejemplo02 {
                     || salida.equals("y")) {
                 bandera = false;
             }
+            /*Utilice OR para poder comparar lo ingresado, entonces si ingresa
+            si O s O yes O y, va hacer que bandera se vuelva false
+            */
+            
 
         } while (bandera); // (bandera==true)
 
