@@ -39,8 +39,8 @@ public class Ejemplo01 {
 
 }
 /*
-1)En la linea 31, se guarda los datos, por la variable informe q almacena, por eso
+1)En la linea 31, se guarda los datos, por la variable informe que almacena, por eso
 en la salida sale la cadena de los valores q fue tomando el contador.
-2)Enla linea 32, se va sobre escribiendo, en la salida sel 10 porque solo se 
+2)En la linea 32, se va sobre escribiendo, en la salida sale 10 porque solo se 
 remplazo el numero del contador y no se guardo.
 */
